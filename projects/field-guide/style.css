@@ -1,0 +1,653 @@
+/* 
+Fonts/Type Scale: 
+Barlow Condensed
+h1 - 76px, 48px, 800 italic
+h2 - 48px, 34px, 800
+h3 - 26px, 22px, 700
+IBM Plex Mono
+body - 16px, 14px, 400
+nav - 16px, 14px, 600
+labels - 12px, 12px, 500
+
+Colors:
+deepblack: #0B0F14
+offwhite: #F5F7FA
+yellow: #FCEE0A
+pink: #FF3B7D
+cyan: #00E5E5
+
+Spacing:
+Margin between sections: 25px
+margin from heading to body: 30px
+Padding inside section: 20px
+
+Images:
+Heading - centered/right aligned
+Section 2 - top right
+Section 5 - top right
+*/
+
+:root {
+  --deepblack: #0B0F14;
+  --offwhite: #F5F7FA;
+  --yellow: #FCEE0A;
+  --pink: #FF3B7D;
+  --cyan: #00E5E5;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+.barlow-condensed-bold {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.barlow-condensed-extrabold {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.barlow-condensed-extrabold-italic {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.ibm-plex-mono-regular {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ibm-plex-mono-medium {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.ibm-plex-mono-semibold {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.ibm-plex-mono-regular-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.ibm-plex-mono-medium-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.ibm-plex-mono-semibold-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+  font-style: italic;
+}
+
+body {
+  margin: 0;
+  background-color: var(--deepblack);
+  color: var(--offwhite);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+header,
+footer {
+  padding: 32px 16px;
+}
+
+.kicker {
+  margin-bottom: -35px;
+  color: var(--cyan);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.tag {
+  margin-bottom: 32px;
+  color: var(--offwhite);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+  color: var(--yellow);
+  margin-bottom: -30px;
+  font-size: 76px;
+  text-transform: uppercase;
+  line-height: 0.9;
+}
+
+h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  color: var(--yellow);
+  margin-bottom: -20px;
+  font-size: 48px;
+  text-transform: uppercase;
+  line-height: 1.0;
+}
+
+h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  color: var(--offwhite);
+  font-size: 26px;
+  text-transform: uppercase;
+  margin-bottom: -10px;
+}
+
+.headtag {
+  text-transform: uppercase;
+  margin-bottom: -20px;
+  padding-bottom: 30px;
+  border-bottom: 4px solid var(--yellow);
+}
+
+a {
+  color: var(--offwhite);
+  text-decoration: none;
+  border: 1px solid var(--offwhite);
+  margin: 8px;
+  padding: 10px 15px;
+}
+
+.sidebar ul {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 26px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-transform: uppercase;
+  color: var(--offwhite);
+}
+
+.sidebar a {
+  display: block;
+  padding: 6px 20px;
+  color: var(--offwhite);
+  line-height: 1.0;
+}
+
+code {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 16px;
+  color: var(--pink);
+}
+
+pre {
+  margin: 24px 0 0;
+  padding: 20px;
+  background-color: var(--deepblack);
+  border: 1px solid var(--pink);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+pre {
+  position: relative;
+  padding: 20px 65px;
+}
+
+pre::before,
+pre::after {
+  content: "⚠︎";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--pink);
+  font-family: Arial, sans-serif;
+  font-size: 32px;
+  line-height: 1;
+}
+
+pre::before {
+  left: 20px;
+}
+
+pre::after {
+  right: 20px;
+}
+
+pre code {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 16px;
+  color: var(--pink);
+  text-transform: uppercase;
+  line-height: 1.5;
+
+  white-space: pre-line;
+  overflow-wrap: break-word;
+  max-width: 100%;
+  min-width: 0;
+  text-align: left;
+}
+
+.explore-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.explore-list li {
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.location {
+  color: var(--cyan);
+}
+
+.explore-subheading {
+  color: var(--yellow);
+  margin-bottom: 5px;
+}
+
+.district-subtitle {
+  color: var(--cyan);
+}
+
+footer {
+  color: var(--offwhite);
+  border-top: 4px solid var(--yellow);
+  border-bottom: 4px solid var(--pink);
+  margin-bottom: 40px;
+  text-align: right;
+  text-transform: uppercase;
+  margin: 16px;
+}
+
+footer h3 {
+  line-height: 1.0;
+  margin-top: 40px;
+}
+
+.deco img {
+  display: block;
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.sidebar {
+  width: 300px;
+  flex-shrink: 0;
+  padding: 4px;
+  background-color: var(--deepblack);
+  border: 1px solid var(--cyan);
+  border-radius: 0px;
+}
+
+.content {
+  flex: 1;
+}
+
+/* ============================================================
+   Sticky sidebar
+   ============================================================ */
+.sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: flex-start;
+}
+
+
+/* ============================================================
+   Sections
+   ============================================================ */
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: var(--deepblack);
+  border: 1px solid var(--offwhite);
+  border-radius: 0px;
+  scroll-margin-top: 1rem;
+}
+
+header {
+  background-image: url("images/night-city-header.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+h2 {
+  color: var(--yellow);
+}
+
+.sidebar a {
+  color: var(--offwhite);
+}
+
+.nav-number {
+  color: var(--pink);
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.sidebar a:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.nav-title {
+  color: var(--cyan);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 16px;
+  text-transform: uppercase;
+  margin: 0 0 10px;
+  padding-left: 10px;
+}
+
+/* ============================================================
+   Placed images
+   ============================================================ */
+section {
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.deco {
+  position: absolute;
+  width: 100%;
+  height: auto;
+  top: 0;
+  right: 0;
+  opacity: 0.8;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.deco img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Westbrook and Pacifica images */
+#deco-2,
+#deco-5 {
+  top: 0;
+  right: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* ============================================================
+   Footer buttons
+   ============================================================ */
+
+.content {
+  min-width: 0;
+}
+
+.footer-buttons {
+  display: flex;
+  gap: 16px;
+  margin: 30px 0 50px;
+}
+
+.footer-buttons a {
+  flex: 1;
+  background-color: var(--yellow);
+  color: var(--deepblack);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  padding: 10px;
+  border: none;
+  margin: 0;
+}
+
+.footer-buttons a:hover {
+  background-color: var(--cyan);
+}
+
+/* CASE STUDY PAGE */
+
+.case-header {
+  border-bottom: 4px solid var(--yellow);
+}
+
+.case-header h1 {
+  margin: 0;
+  font-size: 76px;
+  line-height: 1;
+}
+
+.case-header h3 {
+  margin: 5px 0 20px;
+  font-size: 26px;
+  line-height: 1;
+}
+
+/* Back to Guide Link */
+
+.back-to-guide {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 0;
+  border: none;
+  color: var(--cyan);
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.back-to-guide:hover {
+  color: var(--yellow);
+}
+
+/* Case Study Content */
+
+.case-content {
+  width: calc(100% - 32px);
+  max-width: 1120px;
+  margin: 24px auto;
+}
+
+.case-section {
+  margin-bottom: 16px;
+  padding: 0;
+  border: none;
+}
+
+/* Section Headings */
+
+.case-section-title {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--offwhite);
+  color: var(--cyan);
+  font-size: 36px;
+  line-height: 1;
+}
+
+/* Section Text */
+
+.case-answer {
+  padding: 16px;
+  border: 1px solid var(--offwhite);
+  border-top: none;
+}
+
+.case-question {
+  margin: 0 0 16px;
+  color: var(--yellow);
+  font-size: 26px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.case-answer p {
+  margin: 0 0 16px;
+}
+
+.case-answer p:last-child {
+  margin-bottom: 0;
+}
+
+
+@media (min-width: 641px) {
+  header,
+  .container,
+  footer {
+    width: calc(100% - 32px);
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  header,
+  .container,
+  footer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.content {
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+
+  /* Stack main layout */
+  .container {
+    flex-direction: column;
+  }
+
+  /* Release sidebar */
+  .sidebar {
+    width: auto;
+    align-self: stretch;
+    position: static;
+    padding: 8px 10px;
+  }
+
+  .nav-title {
+    display: none;
+  }
+
+  /* Mobile navigation */
+  .sidebar ul {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .sidebar li {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .sidebar a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--yellow);
+    border: none;
+    margin: 0;
+    padding: 5px 0;
+    font-size: 0;
+  }
+
+  .nav-number {
+    color: var(--deepblack);
+    font-size: 26px;
+    margin: 0;
+  }
+
+  .sidebar a:hover {
+    background-color: var(--cyan);
+  }
+
+  /* Hide decorative images */
+  .deco {
+    display: none;
+  }
+
+  /* Stack footer buttons */
+  .footer-buttons {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  /* Tighten headings */
+  header h1,
+  footer h1 {
+    line-height: 0.9;
+  }
+
+  footer h3 {
+    line-height: 1;
+  }
+
+  /* Mobile advisory boxes */
+  pre {
+    padding: 20px;
+  }
+
+  pre::before,
+  pre::after {
+    display: none;
+  }
+  
+/* Case Study Mobile */
+
+.case-header h1 {
+  font-size: 48px;
+}
+
+.case-header h3 {
+  font-size: 22px;
+}
+
+.case-section-title {
+  font-size: 30px;
+}
+
+.case-question {
+  font-size: 22px;
+}
+
+}

@@ -1,0 +1,178 @@
+/* 
+Type:
+heading font: Bebas Neue
+body font: IBM Plex Sans 
+h1: 96px; 400; line-height: normal
+h2: 32px; 400; line-height: normal
+body: 20px; 300, 400, 700; line-height: normal
+
+Color:
+h1/body-text: #101010
+h2/secondary: #A15F3C
+primary: #470D09
+background: #DFDFDF
+accent: #BFA667
+
+Spacing: 
+main column width: 868px 
+space between sections: 120px
+photo: full width
+
+Timeline:
+Dates: IBM Plex Sans, 20px, 700
+Text: IBM Plex Sans, 20px, 400
+text-color: #DFDFDF
+background color: #470D09
+*/
+
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ibm-plex-sans-<uniquifier> {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+body {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: normal;
+  color: #101010;
+  background-color: #DFDFDF;
+}
+
+h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 96px;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 29px;
+  font-weight: 400;
+  text-align: center;
+  color: #A15F3C;
+  margin-top: -50px;
+  margin-bottom: 0px;
+}
+
+main {
+  max-width: 868px;
+  margin: 0 auto;
+  padding: 32px 40px;
+}
+
+figure {
+  margin-top: 0px;
+}
+
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+figcaption {
+  font-weight: 300;
+  font-style: italic;
+  font-size: 14px;
+  text-align: center;
+}
+
+section {
+  margin: 80px;
+}
+
+.timeline {
+  list-style: none;
+  color: #DFDFDF;
+  background-color: #470D09;
+  padding: 55px;
+}
+
+.timeline li {
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+.links {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: -50px;
+}
+
+.sources {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 29px;
+  font-weight: 400;
+  margin-bottom: -10px;
+  margin-top: 60px;
+}
+
+blockquote {
+  font-size: 55px;
+  text-align: center;
+  font-style: italic;
+  font-weight: 300;
+  color: #470D09;
+  margin-bottom: 20px;
+}
+
+.caption {
+  text-align: center;
+  font-size: 15px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #470D09;
+  margin-bottom: 100px;
+}
+
+a:link {
+  font-weight: 700;
+  text-decoration: none;
+  color: #A15F3C;
+}
+
+a:visited {
+  color: #A15F3C;
+}
+
+a:hover {
+  color: #BFA667;
+}
+
+a:focus {
+  outline: 2px solid #1a73e8;
+  background-color: #f1f3f4;
+}
+
+footer {
+  text-align: right;
+  max-width: 868px;
+  margin: 0 auto;
+  padding: 25px 75px;
+  color: #DFDFDF;
+  background-color: #470D09;
+}
+
+.footertitle {
+  font-size: 29px;
+}
+
+.created {
+  font-weight: 300;
+  font-style: italic;
+  font-size: 14px;
+}

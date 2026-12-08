@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case Study: Night City District Directory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,700;0,800;1,800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="case-study-page">
+
+  <header class="case-header">
+    <h1>Case Study:</h1>
+    <h3>Night City District Directory</h3>
+    <a class="back-to-guide" href="index.html">Back to Guide</a>
+  </header>
+
+  <main class="case-content" id="case-content">
+
+    <section class="case-section" id="design-decisions">
+      <h2 class="case-section-title">Design Decisions</h2>
+      <div class="case-answer">
+        <h3 class="case-question">What design choices did you make and why?</h3>
+          <p>I wanted this field guide to feel like something a traveler might actually use in Night City, rather than a typical information website. I used a near-black background, bold yellow headings, cyan labels, and pink warnings to reflect Cyberpunk 2077's visual identity. Barlow Condensed makes the titles feel like posters or signage, while IBM Plex Mono gives the smaller text a technical, directory-like appearance.</p>
+          <p>I organized the guide into five district files so visitors could quickly find an area without getting overwhelmed by information. Each file follows the same structure: an introduction, a district advisory, and places worth exploring. I also chose to keep the footer right-aligned after receiving feedback that its asymmetry made it feel connected to the layout rather than separate from it.</p>
+        </div>
+    </section>
+
+    <section class="case-section" id="technical-challenges">
+      <h2 class="case-section-title">Technical Challenges</h2>
+      <div class="case-answer">
+        <h3 class="case-question">What was difficult to code? How did you solve it?</h3>
+          <p>One challenge was getting the district advisory boxes to look right as the screen became narrower. The <code>&lt;pre&gt;</code> element preserved extra spaces from my HTML, which made the lines break in strange places. I learned to clean up the markup and use <code>white-space: pre-line</code> so I could keep intentional line breaks while allowing text to wrap.</p>
+          <p>I also had to separate the colors within individual links and descriptions. Wrapping the sidebar numbers and location names in <code>&lt;span&gt;</code> elements gave me control over their colors without changing the rest of the text. For the advisory warnings, CSS pseudo-elements let me add decorative symbols without making separate image files.</p>
+        </div>
+    </section>
+
+    <section class="case-section" id="responsive-strategy">
+      <h2 class="case-section-title">Responsive Strategy</h2>
+      <div class="case-answer">
+        <h3 class="case-question">How did you adapt your design for mobile?</h3>
+          <p>On desktop, the guide uses two columns: a sticky district index on the left and the district files on the right. I set the overall layout to a maximum width of 1120 pixels, which creates 160-pixel side margins on a 1440-pixel screen. That keeps the design from feeling too stretched out.</p>
+          <p>At 640 pixels and below, a media query changes the main container to a vertical layout and releases the sticky navigation so it sits above the content. The navigation links become a Flexbox row of five yellow numbered buttons, decorative images are hidden, and the footer buttons stack. I also tightened heading line heights to avoid large gaps when titles wrap on smaller screens.</p>
+        </div>
+    </section>
+
+    <section class="case-section" id="learning-moments">
+      <h2 class="case-section-title">Learning Moments</h2>
+      <div class="case-answer">
+        <h3 class="case-question">What did you learn about Flexbox or CSS positioning?</h3>
+          <p>The biggest lesson was that layout and spacing are controlled by different properties. Flexbox helped me build the desktop columns and redistribute the navigation links for mobile. I also learned why <code>min-width: 0</code> matters on a flex child: without it, long content can prevent the column from shrinking properly.</p>
+          <p>Working with <code>position: sticky</code> helped me understand that the sidebar can remain visible during desktop scrolling but should return to <code>position: static</code> when the layout folds. I also discovered that changing <code>line-height</code> is often a better solution for awkward multi-line headings than changing all the margins around them.</p>
+        </div>
+    </section>
+
+    <section class="case-section" id="future-improvements">
+      <h2 class="case-section-title">Future Improvements</h2>
+      <div class="case-answer">
+        <h3 class="case-question">What would you add or change with more time?</h3>
+          <p>I would like to refine the mobile version so the district cards can expand and collapse, similar to the accordion layout in my Figma mockup. That would let visitors scan the different districts more quickly instead of scrolling through every description.</p>
+          <p>After that, I would spend more time checking accessibility, including keyboard navigation, focus states, and readable text sizes. I would also test more screen widths and polish the transitions between desktop and mobile layouts.</p>
+        </div>
+    </section>
+  </main>
+
+  <footer>
+    <h1>End of the road, choom.</h1>
+    <h3>You've seen what Night City has to offer. The rest is up to you.</h3>
+
+    <div class="footer-buttons">
+      <a href="https://acozub.github.io/desn368-portfolio/" target="_blank" rel="noopener noreferrer">View Portfolio</a>
+      <a href="#case-content">Read Case Study</a>
+    </div>
+
+    <small>&copy; 2026 Andy Cozub | Interactive Field Guide</small>
+    <p class="footer-credits"><small>An unofficial fan-made project. Cyberpunk 2077 &copy; CD PROJEKT RED. Cyberpunk universe created by Mike Pondsmith. Game imagery credited to CD PROJEKT RED.</small></p>
+  </footer>
+
+</body>
+</html>
