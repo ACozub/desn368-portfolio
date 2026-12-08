@@ -12,53 +12,53 @@ This repository documents my journey through DESN 368, where I learned to build 
 
 ## My service
 
-I make [what you offer] for [who it is for].
+I make Stop-motion, illustrations, and motion graphics for nerds who never grew up.
 
-My call to action: [the words on your button]
+My call to action: “See the Work”
 
-- [Service 1]
-- [Service 2]
-- [Service 3]
+- Stop-Motion
+- Illustration
+- Motion Graphics
 
 ## Design direction
 
 For my site, I pursued a [describe your vibe in 2-3 words] aesthetic.
 
-- **Heading font:** [Font Name]
-- **Body font:** [Font Name]
-- **Background:** [Hex Code]
-- **Text:** [Hex Code]
-- **Accent:** [Hex Code]
-- **Secondary:** [Hex Code]
-- **Error or success:** [Hex Code]
+- **Heading font:** Syne ExtraBold
+- **Body font:** Geologica Thin
+- **Background:** #000000
+- **Text:** #FFFFFF
+- **Accent:** #FFE30B
+- **Secondary:** #066FA6
+- **Error or success:** #E33562
 
-[View my Figma file](https://www.figma.com/file/[your-figma-link])
+[View my Figma file](https://www.figma.com/design/yoPBBxjGRv6UrTTSQlxQAg/portfolio-landing-cozub-f26?node-id=0-1&t=iPvxX2tUwnLhowdi-1)
 
 ## Featured projects
 
 ### The Recipe
 
-[1-sentence description]
+Recipe page and history site for classic buttermilk pancakes.
 
 [View project](https://ACozub.github.io/desn368-portfolio/projects/recipe/)
 
 ### Tribute Site
 
-[1-sentence description]
+Tribute site for American-born stop-motion animator and visual effects pioneer Ray Harryhausen.
 
 [View project](https://ACozub.github.io/desn368-portfolio/projects/tribute/)
 
 ### Field Guide
 
-[1-sentence description]
+A field guide for the different districts of Night City from the game and world of Cyberpunk 2077.
 
 [View project](https://ACozub.github.io/desn368-portfolio/projects/field-guide/)
 
-### [Work that shows your service]
+### Andy Cozub Motion Reel 2026
 
-[1-sentence description]
+A collection of motion graphic work from 2026.
 
-[View it](https://[your-link])
+[View it](https://vimeo.com/1175049708?share=copy&fl=sv&fe=ci)
 
 ## Technical skills demonstrated
 
