@@ -1,33 +1,95 @@
-# DESN 368 portfolio · Andy Cozub
 
-**Live site:** <a href="https://ACozub.github.io/desn368-portfolio/" target="_blank">
-ACozub.github.io/desn368-portfolio/</a>
+# Andy Cozub · Portfolio and Product Landing Page
 
-This repository holds your homepage and every project it links to. CodePen takes a deployed Pen offline when a PRO plan ends, so anything your portfolio links to has to live here before the quarter ends.
+DESN 368 · Web Design + Code 1 · Fall 2026 · Eastern Washington University
 
-## What is in here
+## About this repository
 
-| Folder or file | Holds |
-| --- | --- |
-| `index.html` | your homepage |
-| `css/` | stylesheets |
-| `images/` | images |
-| `js/` | scripts |
-| `projects/` | one folder for each project, each with its own `index.html` |
-| `.github/workflows/` | the file that publishes the site every time a commit reaches GitHub. Leave it alone. |
-| `.devcontainer/` | the Codespace's setup. It installs the preview. Leave it alone. |
+This repository documents my journey through DESN 368, where I learned to build for the web with HTML and CSS, and how the web works at the source level.
 
-## Move-in checklist
+- [View my live site](https://ACozub.github.io/desn368-portfolio/)
+- [View my learning log](https://ACozub.github.io/desn368-portfolio/learning-log.html): weekly progress and exercises
 
-Tick a box by changing `[ ]` to `[x]` in this file. Then commit.
+## My service
 
-- [x] **1. Import your CodePen 2.0 export.** Your homepage Pen, `desn368-home`, becomes `index.html` here.
-- [x] **2. Put each file in its folder.** `style.css` goes in `css/`, images in `images/`, scripts in `js/`. Update every `href` and `src` to match.
-- [x] **3. Switch Pages on.** Settings, then Pages, then Source: GitHub Actions. Put your live address at the top of this file.
-- [x] **4. Check the live site.** Your homepage opens at the live address with its styles and every image.
-- [x] **5. Move your recipe in:** `projects/recipe/`.
-- [x] **6. Move your tribute in:** `projects/tribute/`.
-- [x] **7. Build your field guide here:** `projects/field-guide/`.
-- [x] **8. Move in any other CodePen project you want to keep.** It can go in any folder you choose inside `projects/`. Not sure what to move? Ask Professor Masingale.
-- [x] **9. Make your homepage link only to your projects.** Take the old links off the homepage. Link each project by its folder: `projects/recipe/`, not a `codepen.app` address.
-- [x] **10. Cut the last ties to CodePen.** Search the repository for `codepen` and `cdpn`. No page, stylesheet or script loads anything from those addresses. Then save a copy: Code, then Download ZIP.
+I make [what you offer] for [who it is for].
+
+My call to action: [the words on your button]
+
+- [Service 1]
+- [Service 2]
+- [Service 3]
+
+## Design direction
+
+For my site, I pursued a [describe your vibe in 2-3 words] aesthetic.
+
+- **Heading font:** [Font Name]
+- **Body font:** [Font Name]
+- **Background:** [Hex Code]
+- **Text:** [Hex Code]
+- **Accent:** [Hex Code]
+- **Secondary:** [Hex Code]
+- **Error or success:** [Hex Code]
+
+[View my Figma file](https://www.figma.com/file/[your-figma-link])
+
+## Featured projects
+
+### The Recipe
+
+[1-sentence description]
+
+[View project](https://ACozub.github.io/desn368-portfolio/projects/recipe/)
+
+### Tribute Site
+
+[1-sentence description]
+
+[View project](https://ACozub.github.io/desn368-portfolio/projects/tribute/)
+
+### Field Guide
+
+[1-sentence description]
+
+[View project](https://ACozub.github.io/desn368-portfolio/projects/field-guide/)
+
+### [Work that shows your service]
+
+[1-sentence description]
+
+[View it](https://[your-link])
+
+## Technical skills demonstrated
+
+- Semantic HTML
+- CSS layout with [Flexbox, Grid, or both]
+- Responsive design with media queries
+- CSS custom properties (variables)
+- CSS transitions and keyframe animation
+- A contact form with labels and visible focus
+- Version control with Git and GitHub
+
+## Credits and citations
+
+### Assets
+
+[List any images, icons or other assets you did not make]
+
+### Tutorials and resources
+
+[Any tutorials or other resources that helped]
+
+### AI assistance
+
+[If used: name the AI and list the prompts you used, such as "Asked Claude why my grid overflowed on a phone"]
+
+[If none: "No AI assistance used"]
+
+## Reflection
+
+[Read my reflection](https://ACozub.github.io/desn368-portfolio/reflection.html)
+
+---
+
+© 2026 Andy Cozub. Built for DESN 368 at Eastern Washington University.
