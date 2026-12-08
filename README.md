@@ -1,6 +1,7 @@
 # DESN 368 portfolio · Andy Cozub
 
-**Live site:** <a href="https://ACozub.github.io/desn368-portfolio/" target="_blank">ACozub.github.io/desn368-portfolio/</a>
+**Live site:** <a href="https://ACozub.github.io/desn368-portfolio/" target="_blank">
+ACozub.github.io/desn368-portfolio/</a>
 
 This repository holds your homepage and every project it links to. CodePen takes a deployed Pen offline when a PRO plan ends, so anything your portfolio links to has to live here before the quarter ends.
 
