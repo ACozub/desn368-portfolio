@@ -17,15 +17,15 @@ Build page, Part 1.
 ## Part 2 · Your design
 Design page, and build page, Part 2.
 
-- [ ] Looked back at my Week 1 Moodz and Vibes.
-- [ ] My Figma file has three pages: `Styles`, `Specs` and `Design`.
-- [ ] `Specs` has my offer, my call to action, my services, my breakpoint and my motion.
-- [ ] `Styles` has two fonts: one for headings, one for body text.
-- [ ] `Styles` has five colors: background, text, accent, secondary, and one for error or success.
-- [ ] `Design` has a `Mobile` frame, 375px wide.
-- [ ] `Design` has a `Desktop` frame, 1280px wide.
-- [ ] My site matches my design.
-- [ ] If I changed the design while I built, my reflection says what changed and why.
+- [x] Looked back at my Week 1 Moodz and Vibes.
+- [x] My Figma file has three pages: `Styles`, `Specs` and `Design`.
+- [x] `Specs` has my offer, my call to action, my services, my breakpoint and my motion.
+- [x] `Styles` has two fonts: one for headings, one for body text.
+- [x] `Styles` has five colors: background, text, accent, secondary, and one for error or success.
+- [x] `Design` has a `Mobile` frame, 375px wide.
+- [x] `Design` has a `Desktop` frame, 1280px wide.
+- [x] My site matches my design.
+- [x] If I changed the design while I built, my reflection says what changed and why.
 
 ## Part 3 · The page: content
 Build page, Part 3, Required content.
@@ -80,16 +80,16 @@ Build page, Part 4.
 ## Part 6 · README
 Build page, Part 1, and AI and sources. The README templates are in the templates repository.
 
-- [ ] Replaced my `README.md` with a README template.
-- [ ] Replaced every `[bracketed]` part with my own words and links.
-- [ ] It has my live address and a link to my learning log.
-- [ ] It says what I offer, who it is for, my call to action and my three services.
-- [ ] Design direction: my two fonts, my five colors and a link to my Figma file.
-- [ ] It lists my recipe, my tribute, my field guide and my service work, each with one sentence and a link.
+- [x] Replaced my `README.md` with a README template.
+- [x] Replaced every `[bracketed]` part with my own words and links.
+- [x] It has my live address and a link to my learning log.
+- [x] It says what I offer, who it is for, my call to action and my three services.
+- [x] Design direction: my two fonts, my five colors and a link to my Figma file.
+- [x] It lists my recipe, my tribute, my field guide and my service work, each with one sentence and a link.
 - [ ] It credits any image, icon or other asset I did not make.
 - [ ] It lists the tutorials and other resources I used.
 - [ ] It names any AI I used and lists my prompts, or says “No AI assistance used”.
-- [ ] Deleted the “How to use” comment block at the top.
+- [x] Deleted the “How to use” comment block at the top.
 
 ## Part 7 · Turn in
 Build page, Part 6. Due Wednesday, December 9, 1:00 p.m.
