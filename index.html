@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Andy Cozub — stop-motion, illustration, and motion graphics for nerds who never grew up.">
+  <title>Andy Cozub | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:slnt,wght@-12..0,100&amp;family=Syne:wght@800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <header class="site-header container" id="top">
+    <a class="logo" href="index.html" aria-label="Andy Cozub home">
+      <img src="images/logo.png" alt="AC">
+    </a>
+
+    <!-- Native details/summary makes the mobile menu work without JavaScript. -->
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <details class="mobile-nav">
+      <summary aria-label="Navigation menu"><span class="menu-icon" aria-hidden="true"></span></summary>
+      <nav aria-label="Mobile navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </details>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-label="Introduction">
+      <h1>Stop-motion, illustrations, and motion graphics for nerds who never grew up.</h1>
+      <a class="work-button" href="#projects">See the Work</a>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-text">
+        <h2>About</h2>
+        <p>Andy Cozub is a designer and creative.<br>
+        Based in Spokane, WA.<br>
+        He is fueled by his impostor syndrome and the race against Father Time.<br>
+        Specializes in animation and illustration, but mostly just likes to make cool shit.</p>
+      </div>
+      <img class="portrait" src="images/portrait.jpg" alt="Portrait of Andy Cozub">
+    </section>
+
+    <section class="services" id="services">
+      <h2>Services</h2>
+      <div class="card-row">
+        <article class="service-card">
+          <img class="card-image" src="images/stop-motion.jpg" alt="A hooded LEGO character in a stop-motion animation">
+          <h3>Stop-Motion</h3>
+        </article>
+        <article class="service-card">
+          <img class="card-image" src="images/illustration.jpg" alt="Illustrated action scene with dramatic lighting">
+          <h3>Illustration</h3>
+        </article>
+        <article class="service-card">
+          <img class="card-image" src="images/motion-graphics.jpg" alt="Doobie Digital motion graphics title">
+          <h3>Motion Graphics</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" id="projects" aria-label="Projects">
+      <article class="featured-work">
+        <!-- Replace the image link below with your published motion reel URL. -->
+        <a href="images/motion-reel.jpg" target="_blank" rel="noopener" aria-label="Open motion reel thumbnail">
+          <img src="images/motion-reel.jpg" alt="Andy Cozub Motion Reel 2026 title card">
+        </a>
+        <h2>Featured Work</h2>
+        <a class="project-link reel-link" href="images/motion-reel.jpg" target="_blank" rel="noopener">Andy Cozub Motion Reel 2026</a>
+        <p>A collection of motion graphic work from 2026.</p>
+      </article>
+
+      <div class="course-projects">
+        <h2>Course Projects</h2>
+        <div class="card-row">
+          <!-- Replace the temporary thumbnail links with your project URLs. -->
+          <article class="project-card">
+            <a href="images/recipe-site.jpg" target="_blank" rel="noopener" aria-label="Open Recipe Site preview"><img class="card-image" src="images/recipe-site.jpg" alt="Screenshot of the buttermilk pancake recipe website"></a>
+            <h3><a class="project-link" href="images/recipe-site.jpg" target="_blank" rel="noopener">Recipe Site</a></h3>
+            <p>A recipe page for some classic buttermilk pancakes.</p>
+          </article>
+          <article class="project-card">
+            <a href="images/tribute-site.jpg" target="_blank" rel="noopener" aria-label="Open Tribute Site preview"><img class="card-image" src="images/tribute-site.jpg" alt="Screenshot of the Ray Harryhausen tribute website"></a>
+            <h3><a class="project-link" href="images/tribute-site.jpg" target="_blank" rel="noopener">Tribute Site</a></h3>
+            <p>A tribute site to the legendary animator Ray Harryhausen.</p>
+          </article>
+          <article class="project-card">
+            <a href="images/night-city.jpg" target="_blank" rel="noopener" aria-label="Open Night City Field Guide preview"><img class="card-image" src="images/night-city.jpg" alt="Screenshot of the Night City Field Guide website"></a>
+            <h3><a class="project-link" href="images/night-city.jpg" target="_blank" rel="noopener">Night City<br>Field Guide</a></h3>
+            <p>A tour guide of the different districts of Night City from the video game Cyberpunk 2077.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <!-- Connect a form service and remove disabled from the button before publishing. -->
+      <form class="contact-form" method="post">
+        <label class="visually-hidden" for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Name" autocomplete="name" required>
+        <label class="visually-hidden" for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Email" autocomplete="email" required>
+        <label class="visually-hidden" for="comment">Comment</label>
+        <textarea id="comment" name="comment" placeholder="Comment" rows="6" required></textarea>
+        <button type="submit" disabled>Send</button>
+        <p class="form-note">Contact form not connected yet.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img class="footer-logo" src="images/logo.png" alt="" aria-hidden="true">
+    <div class="container footer-content">
+      <small>&copy; 2026 Andy Cozub | <a href="reflection.html">Reflection</a></small>
+    </div>
+  </footer>
+</body>
+</html>

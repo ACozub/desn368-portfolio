@@ -1,0 +1,327 @@
+/* ============================================================
+   Styles: Andy Cozub portfolio Figma style guide.
+   Syne ExtraBold (800); Geologica Thin (100).
+   Desktop: 1160px maximum content width. Mobile: 640px and below.
+   ============================================================ */
+:root {
+  --black: #000000;
+  --white: #FFFFFF;
+  --gray: #FFFFFF; /* Neutral borders and controls use the palette white. */
+  --yellow: #FFE30B;
+  --blue: #066FA6;
+  --pink: #E33562;
+  --heading-font: "Syne", Arial, sans-serif;
+  --body-font: "Geologica", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background-color: var(--black);
+  color: var(--white);
+  font-family: var(--body-font);
+  font-size: 20px;
+  font-weight: 100;
+  line-height: 1.35;
+}
+
+h1, h2, h3, p { margin: 0; }
+
+h1, h2, h3 {
+  overflow-wrap: break-word;
+  font-family: var(--heading-font);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+h1 { font-size: 28px; }
+h2 { font-size: 40px; }
+h3 { font-size: 24px; }
+
+img { display: block; max-width: 100%; }
+
+a { color: inherit; }
+a:hover { color: var(--white); }
+a:focus-visible, summary:focus-visible, button:focus-visible,
+input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 4px;
+}
+
+.container {
+  width: calc(100% - 48px);
+  max-width: 1160px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+section { scroll-margin-top: 24px; }
+
+/* Header and navigation */
+.site-header { padding-top: 46px; }
+.logo { display: block; width: 220px; margin: 0 auto; }
+.logo img { width: 100%; }
+.desktop-nav { margin-top: 84px; }
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nav-links a {
+  display: block;
+  border: 1px solid var(--gray);
+  padding: 13px 27px;
+  font-family: var(--heading-font);
+  font-weight: 800;
+  font-size: 20px;
+  text-decoration: none;
+  text-align: center;
+}
+.nav-links a:hover { border-color: var(--blue); background-color: var(--blue); color: var(--white); }
+.mobile-nav { display: none; }
+
+/* Hero */
+.hero { text-align: center; margin: 118px 0 120px; }
+.hero h1 { max-width: 1160px; margin: 0 auto 46px; }
+.work-button {
+  display: inline-block;
+  border: 1px solid var(--yellow);
+  padding: 10px 38px;
+  color: var(--yellow);
+  font-family: var(--heading-font);
+  font-weight: 800;
+  font-size: 42px;
+  line-height: 1.1;
+  text-decoration: none;
+}
+.work-button:hover { background-color: var(--blue); border-color: var(--blue); color: var(--white); }
+
+/* About: rounded on the right on desktop, rounded at the bottom on mobile. */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  min-height: 372px;
+  padding: 30px 26px 30px 34px;
+  border: 1px solid var(--gray);
+  border-radius: 0 200px 200px 0;
+}
+.about-text { flex: 1; min-width: 0; }
+.about-text h2 { margin-bottom: 52px; }
+.about-text p { max-width: 650px; }
+.portrait {
+  width: 30%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  filter: grayscale(100%);
+  flex-shrink: 0;
+}
+
+/* Shared three-column card layout */
+.services { margin-top: 120px; }
+.services h2, .course-projects h2 { margin-bottom: 48px; }
+.card-row { display: flex; gap: 14px; }
+.service-card, .project-card { flex: 1; min-width: 0; }
+.card-image { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.service-card h3 { margin-top: 46px; }
+
+/* Projects */
+.projects { margin-top: 160px; }
+.featured-work {
+  width: 77%;
+  margin: 0 auto;
+  border: 1px solid var(--yellow);
+  border-bottom: 0;
+  padding: 50px 100px 55px;
+}
+.featured-work img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.featured-work h2 { color: var(--yellow); margin: 40px 0 18px; }
+.project-link { color: var(--pink); text-decoration: underline; text-underline-offset: 3px; }
+.project-link:hover { color: var(--white); background-color: var(--blue); }
+.featured-work p { font-style: oblique 12deg; }
+.course-projects { margin-top: 120px; }
+.project-card h3 { margin: 30px 0 18px; }
+.project-card p { line-height: 1.35; }
+
+/* Contact */
+.contact { margin-top: 150px; text-align: center; }
+.contact h2 { margin-bottom: 50px; }
+.contact-form {
+  width: 60%;
+  max-width: 690px;
+  margin: 0 auto;
+  border: 1px solid var(--gray);
+  padding: 85px 64px 55px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+.contact-form input, .contact-form textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--gray);
+  border-radius: 0;
+  background-color: var(--black);
+  color: var(--white);
+  font: inherit;
+  padding: 25px 20px;
+}
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: var(--gray); opacity: 1; }
+.contact-form textarea { min-height: 285px; resize: vertical; }
+.contact-form button {
+  align-self: center;
+  border: none;
+  border-radius: 0;
+  background-color: var(--gray);
+  color: var(--black);
+  font-family: var(--heading-font);
+  font-size: 40px;
+  font-weight: 800;
+  padding: 8px 45px;
+  cursor: pointer;
+}
+.contact-form button:not(:disabled):hover { background-color: var(--blue); color: var(--white); }
+.contact-form button:disabled { cursor: not-allowed; }
+.form-note { color: var(--gray); font-size: 14px; margin-top: -28px; }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Footer: oversized, cropped logo */
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  margin-top: 215px;
+  min-height: 460px;
+  display: flex;
+  align-items: flex-end;
+}
+.footer-logo {
+  position: absolute;
+  width: 62%;
+  max-width: 960px;
+  right: -7%;
+  bottom: -15%;
+  opacity: 0.19;
+  pointer-events: none;
+}
+.footer-content { position: relative; padding-bottom: 54px; }
+.footer-content small { font-size: 20px; }
+.footer-content a { color: var(--pink); text-decoration: none; }
+.footer-content a:hover { color: var(--white); background-color: var(--blue); text-decoration: underline; }
+
+/* Reflection page */
+.reflection { padding-top: 100px; min-height: 50vh; }
+.reflection h1 { margin: 32px 0; }
+.reflection h2 { margin: 40px 0 15px; }
+.reflection p { max-width: 750px; }
+
+/* Intermediate widths: keep the three columns but reduce type and spacing. */
+@media (max-width: 1000px) {
+  .nav-links { gap: 8px; }
+  .nav-links a { padding: 12px 8px; }
+  .nav-links li { min-width: 0; }
+  .about { min-height: 260px; }
+  .about-text h2 { margin-bottom: 32px; }
+  .work-button { font-size: 32px; }
+  .featured-work { padding: 35px 55px; }
+  .contact-form { padding: 48px 35px; gap: 28px; }
+  .contact-form textarea { min-height: 200px; }
+  .form-note { margin-top: -10px; }
+}
+
+/* Mobile layout: the same 640px breakpoint as the Night City guide. */
+@media (max-width: 640px) {
+  body { font-size: 14px; line-height: 1.35; }
+  h1 { font-size: 24px; line-height: 1.22; }
+  h2 { font-size: 24px; }
+  h3 { font-size: 20px; }
+  .container { width: calc(100% - 52px); }
+  .featured-work h2 { overflow-wrap: anywhere; }
+  .site-header { position: relative; padding-top: 16px; }
+  .logo { width: 116px; }
+  .desktop-nav { display: none; }
+  .mobile-nav { display: block; position: absolute; top: 26px; right: 0; z-index: 2; }
+  .mobile-nav summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--gray);
+    list-style: none;
+    cursor: pointer;
+  }
+  .mobile-nav summary::-webkit-details-marker { display: none; }
+  .menu-icon { display: block; position: relative; width: 26px; height: 1px; background: var(--gray); }
+  .menu-icon::before, .menu-icon::after { content: ""; position: absolute; left: 0; width: 100%; height: 1px; background: var(--gray); }
+  .menu-icon::before { top: -8px; }
+  .menu-icon::after { top: 8px; }
+  .mobile-nav .nav-links {
+    position: absolute;
+    right: 0;
+    top: 53px;
+    width: 190px;
+    background-color: var(--black);
+    border: 1px solid var(--gray);
+    padding: 8px;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .mobile-nav .nav-links a { font-size: 14px; padding: 12px; }
+  .hero { margin: 60px 0 30px; }
+  .hero h1 { max-width: 360px; margin-bottom: 35px; }
+  .work-button { font-size: 22px; padding: 6px 11px; }
+  .about {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 60px;
+    min-height: 0;
+    padding: 22px 16px 14px;
+    border-radius: 0 0 250px 250px;
+  }
+  .about-text h2 { margin-bottom: 26px; }
+  .portrait { align-self: center; width: 80%; max-width: 300px; }
+  .services { margin-top: 46px; }
+  .services h2, .course-projects h2 { margin-bottom: 32px; }
+  .card-row { flex-direction: column; gap: 40px; }
+  .service-card h3 { text-align: center; margin-top: 23px; }
+  .projects { margin-top: 65px; }
+  .featured-work { width: 100%; border-bottom: 1px solid var(--yellow); padding: 36px 24px 24px; }
+  .featured-work h2 { margin: 22px 0 12px; }
+  .course-projects { margin-top: 65px; }
+  .course-projects .card-row { gap: 30px; }
+  .project-card h3 { margin: 20px 0 12px; }
+  .contact { margin-top: 85px; }
+  .contact h2 { margin-bottom: 30px; }
+  .contact-form { width: 100%; padding: 24px 16px 20px; gap: 14px; }
+  .contact-form input, .contact-form textarea { padding: 17px 10px; font-size: 16px; }
+  .contact-form textarea { min-height: 150px; }
+  .contact-form button { font-size: 24px; padding: 4px 36px; margin-top: 14px; }
+  .form-note { margin-top: 0; font-size: 11px; }
+  .site-footer { margin-top: 115px; min-height: 240px; }
+  .footer-logo { width: 120%; max-width: none; right: -15%; bottom: -8%; }
+  .footer-content { padding-bottom: 54px; text-align: center; }
+  .footer-content small { font-size: 15px; }
+  .reflection { padding-top: 55px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
