@@ -138,7 +138,7 @@ section { scroll-margin-top: 24px; }
   width: 77%;
   margin: 0 auto;
   border: 1px solid var(--yellow);
-  padding: 50px 100px 55px;
+  padding: 50px 100px 55px 100px;
 }
 .featured-work img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .featured-work h2 { color: var(--yellow); margin: 40px 0 18px; }
