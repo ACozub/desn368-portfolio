@@ -99,8 +99,9 @@ section { scroll-margin-top: 24px; }
   font-size: 42px;
   line-height: 1.1;
   text-decoration: none;
+  transition: transform 0.25s ease, background-color 0.25s ease;
 }
-.work-button:hover { background-color: var(--blue); border-color: var(--blue); color: var(--white); }
+.work-button:hover { background-color: var(--blue); border-color: var(--blue); color: var(--white); transform: scale(1.05); }
 
 /* About: rounded on the right on desktop, rounded at the bottom on mobile. */
 .about {
