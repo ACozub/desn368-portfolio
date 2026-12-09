@@ -386,3 +386,42 @@ section { scroll-margin-top: 24px; }
     margin-right: 6px;
   }
 }
+
+/* HERO TYPEWRITER ANIMATION */
+
+@property --typed {
+  syntax: "<integer>";
+  inherits: true;
+  initial-value: 76;
+}
+
+.typing-hero {
+  animation: typing 12s linear infinite;
+}
+
+.typing-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.typing-word span {
+  opacity: max(0, min(1, calc(var(--typed) - var(--i) + 1)));
+}
+
+@keyframes typing {
+  0% {
+    --typed: 0;
+  }
+
+  40%, 100% {
+    --typed: 76;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .typing-hero {
+    animation: none;
+    --typed: 76;
+  }
+}
