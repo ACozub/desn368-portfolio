@@ -74,17 +74,15 @@ A collection of motion graphic work from 2026.
 
 ### Assets
 
-[List any images, icons or other assets you did not make]
+All assets created by me.
 
 ### Tutorials and resources
 
-[Any tutorials or other resources that helped]
+N/A
 
 ### AI assistance
 
-[If used: name the AI and list the prompts you used, such as "Asked Claude why my grid overflowed on a phone"]
-
-[If none: "No AI assistance used"]
+AI Disclosure: ChatGPT assisted with code development, CSS troubleshooting, and responsive functionality. The visual design, creative direction, and final implementation were my own.
 
 ## Reflection
 
