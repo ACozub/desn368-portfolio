@@ -473,11 +473,16 @@ section { scroll-margin-top: 24px; }
 .service-card-link {
   display: block;
   text-decoration: none;
+  padding: 6px;
+  transition: background-color 0.25s ease;
+}
+
+.service-card-link:hover {
+  background-color: var(--blue);
 }
 
 .service-card-link:hover h3 {
   color: var(--white);
-  background-color: var(--blue);
 }
 
 @media (max-width: 640px) {
