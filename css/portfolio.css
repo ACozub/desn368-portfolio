@@ -214,8 +214,8 @@ section { scroll-margin-top: 24px; }
   position: absolute;
   width: 100%;
   max-width: 736px;
-  right: 0%;
-  bottom: 0%;
+  right: 1%;
+  bottom: 1%;
   opacity: 100%;
   pointer-events: none;
 }
