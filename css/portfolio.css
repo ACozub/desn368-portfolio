@@ -323,3 +323,66 @@ section { scroll-margin-top: 24px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.reflection {
+  max-width: 900px;
+}
+
+.reflection-title {
+  margin: 36px 0 48px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--yellow);
+}
+
+.reflection .reflection-title h1 {
+  margin: 0 0 12px;
+  color: var(--yellow);
+}
+
+.reflection-entry {
+  border: 1px solid var(--white);
+  margin-bottom: 24px;
+  padding: 30px 34px;
+}
+
+.reflection .reflection-entry h2 {
+  margin: 0 0 22px;
+  font-size: 24px;
+}
+
+.reflection-number {
+  display: inline-block;
+  color: var(--yellow);
+  margin-right: 12px;
+}
+
+.reflection .reflection-entry p {
+  max-width: none;
+  line-height: 1.55;
+}
+
+.reflection-back {
+  display: inline-block;
+  margin-top: 16px;
+}
+
+@media (max-width: 640px) {
+  .reflection-title {
+    margin: 28px 0 30px;
+    padding-bottom: 18px;
+  }
+
+  .reflection-entry {
+    padding: 20px 16px;
+    margin-bottom: 18px;
+  }
+
+  .reflection .reflection-entry h2 {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  .reflection-number {
+    margin-right: 6px;
+  }
+}

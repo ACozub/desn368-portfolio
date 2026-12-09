@@ -10,18 +10,73 @@
   <link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body>
-  <header class="site-header container">
-    <a class="logo" href="index.html" aria-label="Andy Cozub home"><img src="images/logo.png" alt="AC"></a>
+  <header class="site-header container" id="top">
+    <a class="logo" href="index.html" aria-label="Andy Cozub home">
+      <img src="images/logo.png" alt="AC">
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <details class="mobile-nav">
+      <summary aria-label="Navigation menu"><span class="menu-icon" aria-hidden="true"></span></summary>
+      <nav aria-label="Mobile navigation">
+        <ul class="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </details>
   </header>
+
   <main class="container reflection">
     <a class="project-link" href="index.html">Back to portfolio</a>
-    <h1>Reflection</h1>
-    <!-- Replace this placeholder with your own course reflection. -->
-    <p>Portfolio reflection to be added.</p>
+    <div class="reflection-title">
+      <h1>Reflection</h1>
+      <p>DESN 368 &middot; Web Design + Code 1 &middot; Fall 2026</p>
+    </div>
+
+    <!-- Draft answers: revise the paragraphs below to reflect your own experience. -->
+    <section class="reflection-entry">
+      <h2><span class="reflection-number">01</span> When code clicked</h2>
+      <p>I think code started making more sense when we began working with Flexbox and responsive layouts. Seeing how one media query could take a desktop layout and make it stack on mobile helped me understand how the pieces worked together. Before that, I was mostly changing values until things looked right. Once I understood what the parent container was doing to its children, I had a much better idea of what to change and why.</p>
+    </section>
+
+    <section class="reflection-entry">
+      <h2><span class="reflection-number">02</span> The hardest part</h2>
+      <p>The Night City Field Guide was probably the hardest assignment for me because I had a pretty specific idea of how I wanted it to look. Getting the sidebar, images, and district sections to work together at different screen sizes was a lot harder than laying them out in Figma. I got through it by breaking the problems down individually, testing changes in the browser, and asking for help when I couldn't figure out why something wasn't working. It taught me that a layout looking right at one screen size doesn't necessarily mean the layout is finished.</p>
+    </section>
+
+    <section class="reflection-entry">
+      <h2><span class="reflection-number">03</span> My design, then and now</h2>
+      <!-- Check this draft against your original Week 1 Moodz and Vibes board. -->
+      <p>I wanted my portfolio to reflect the kind of creative work I enjoy rather than look like a generic portfolio template. I kept the darker, high-contrast direction and the emphasis on bold typography, but simplified the visual system as the site developed. The black background, bright accents, and large images let the work stand out without having too much competing for attention. I also had to think more about how those design choices would translate to mobile instead of just how they looked in a static mockup.</p>
+    </section>
+
+    <section class="reflection-entry">
+      <h2><span class="reflection-number">04</span> My process</h2>
+      <p>If I could redo this quarter, I would give myself more time to experiment with the code before trying to make everything match my mockups. I sometimes spent too much time trying to fix one small visual detail instead of stepping back and figuring out what was causing the issue. I would also spend more time reading documentation and testing individual properties before asking for help. That would make it easier to understand the solution rather than just getting something to work.</p>
+    </section>
+
+    <section class="reflection-entry">
+      <h2><span class="reflection-number">05</span> What's next</h2>
+      <p>I don't necessarily see myself pursuing web design as my main career, since I'm more interested in animation and illustration. That being said, knowing how to build and maintain my own portfolio gives me more control over how I present my work. I also have a better understanding of what is possible when designing something that needs to function on the web. Even if code isn't a huge part of my day-to-day work, it's a skill I can use to make more of my creative ideas happen on my own.</p>
+    </section>
+
+    <a class="project-link reflection-back" href="index.html">Back to portfolio</a>
   </main>
+
   <footer class="site-footer">
     <img class="footer-logo" src="images/footer-logo.png" alt="" aria-hidden="true">
-    <div class="container footer-content"><small>&copy; 2026 Andy Cozub</small></div>
+    <div class="container footer-content">
+      <small>&copy; 2026 Andy Cozub | <a href="index.html">Portfolio</a></small>
+    </div>
   </footer>
 </body>
 </html>
