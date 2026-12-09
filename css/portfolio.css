@@ -314,7 +314,7 @@ section { scroll-margin-top: 24px; }
   .contact-form button { font-size: 24px; padding: 4px 36px; margin-top: 14px; }
   .form-note { margin-top: 0; font-size: 11px; }
   .site-footer { margin-top: 115px; min-height: 240px; }
-  .footer-logo { width: 100%; max-width: 443px; right: -15%; bottom: -8%; }
+  .footer-logo { width: 100%; max-width: 443px; right: 0%; bottom: 0%; }
   .footer-content { padding-bottom: 54px; text-align: center; }
   .footer-content small { font-size: 15px; }
   .reflection { padding-top: 55px; }
