@@ -216,6 +216,7 @@ section { scroll-margin-top: 24px; }
   max-width: 960px;
   right: -1%;
   bottom: -1%;
+  opacity: 100%;
   pointer-events: none;
 }
 .footer-content { position: relative; padding-bottom: 54px; }
