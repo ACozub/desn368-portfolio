@@ -102,14 +102,14 @@ Build page, Part 6. Due Wednesday, December 9, 1:00 p.m.
 - [x] Tabbed through the form.
 - [ ] Pasted my live address into the build assignment’s **Website URL** box.
 - [ ] Pasted my repository’s address in the comment.
-- [ ] Committed this checklist as `CHECKLIST.md`, with every finished box ticked.
+- [x] Committed this checklist as `CHECKLIST.md`, with every finished box ticked.
 
 ## Part 8 · Present
 Build page, Part 6. Wednesday, December 9, 1:00 to 3:00 p.m. You have five minutes.
 
 - [x] I can say what I offer and who it is for, and show my call to action.
 - [x] I have one piece of work to show and open.
-- [ ] I have one decision in my code to show: a variable, the breakpoint, the form or my motion.
+- [x] I have one decision in my code to show: a variable, the breakpoint, the form or my motion.
 - [x] I can say what changed between my Moodz and Vibes and this page.
 - [x] I can do all four in five minutes.
 
