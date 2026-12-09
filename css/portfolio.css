@@ -212,8 +212,8 @@ section { scroll-margin-top: 24px; }
 }
 .footer-logo {
   position: absolute;
-  width: 62%;
-  max-width: 960px;
+  width: 100%;
+  max-width: 736px;
   right: -1%;
   bottom: -1%;
   opacity: 100%;
