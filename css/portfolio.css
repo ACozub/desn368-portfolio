@@ -437,3 +437,68 @@ section { scroll-margin-top: 24px; }
     --typed: 76;
   }
 }
+
+/* SERVICE PAGES */
+.service-page {
+  margin-top: 100px;
+}
+
+.service-page h1 {
+  font-size: 40px;
+  margin-bottom: 48px;
+}
+
+.service-page .project-card h3 {
+  margin: 24px 0 8px;
+}
+
+.service-page .project-link {
+  text-decoration: none;
+}
+
+.service-page .project-link:hover {
+  text-decoration: underline;
+}
+
+.service-back {
+  text-align: center;
+  margin-top: 110px;
+}
+
+.service-footer {
+  margin-top: 95px;
+}
+
+/* Link the homepage service card without changing its layout. */
+.service-card-link {
+  display: block;
+  text-decoration: none;
+}
+
+.service-card-link:hover h3 {
+  color: var(--white);
+  background-color: var(--blue);
+}
+
+@media (max-width: 640px) {
+  .service-page {
+    margin-top: 60px;
+  }
+
+  .service-page h1 {
+    font-size: 24px;
+    margin-bottom: 32px;
+  }
+
+  .service-page .project-card h3 {
+    margin: 20px 0 8px;
+  }
+
+  .service-back {
+    margin-top: 60px;
+  }
+
+  .service-footer {
+    margin-top: 70px;
+  }
+}
