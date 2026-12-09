@@ -79,6 +79,11 @@ button {
   background-color: var(--accent);
 }
 
-a[href]{ color: #E33562; text-decoration: underline; text-underline-offset: 3px; text-align: center; }
+.back-button {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+a[href]{ color: #E33562; text-decoration: underline; text-underline-offset: 3px; }
 
 a[href]:hover { color: white; background-color: #066FA6; }
