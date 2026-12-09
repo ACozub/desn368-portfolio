@@ -79,3 +79,6 @@ button {
   background-color: var(--accent);
 }
 
+a { color: #E33562; text-decoration: underline; text-underline-offset: 3px; }
+
+a:hover { color: white; background-color: #066FA6; }
