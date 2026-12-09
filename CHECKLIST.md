@@ -64,7 +64,7 @@ Build page, Part 3, Technical requirements.
 - [x] A test message from my form reached my email through Web3Forms.
 - [x] After it sends, my form lands on my own `thanks.html`.
 - [x] Every image has descriptive `alt` text.
-- [ ] My own favicon shows in the browser tab.
+- [x] My own favicon shows in the browser tab.
 
 ## Part 5 · Reflection
 Build page, Part 4.
@@ -100,8 +100,8 @@ Build page, Part 6. Due Wednesday, December 9, 1:00 p.m.
 - [x] Clicked every link on the live site.
 - [x] Narrowed the window to a phone’s width.
 - [x] Tabbed through the form.
-- [ ] Pasted my live address into the build assignment’s **Website URL** box.
-- [ ] Pasted my repository’s address in the comment.
+- [x] Pasted my live address into the build assignment’s **Website URL** box.
+- [x] Pasted my repository’s address in the comment.
 - [x] Committed this checklist as `CHECKLIST.md`, with every finished box ticked.
 
 ## Part 8 · Present
